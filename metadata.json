@@ -1,0 +1,6 @@
+{
+  "name": "ShoeVault",
+  "description": "Next-generation Gen Z footwear storefront with curated collections, editorial product details, and secure checkout.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
